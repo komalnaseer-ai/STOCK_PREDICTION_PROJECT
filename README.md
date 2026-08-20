@@ -1,4 +1,4 @@
-# 📈 AI-Powered Intraday Multi-Stock Trend Predictor
+<img width="1881" height="912" alt="image" src="https://github.com/user-attachments/assets/621a6765-ea67-40e5-a6b7-c047b00aa212" /># 📈 AI-Powered Intraday Multi-Stock Trend Predictor
 
 **Final Internship Project — AI/ML Pre-Internship Program, IT Simplera Institute**
 
@@ -212,20 +212,8 @@ Model interpretability artifacts (confusion matrix, ROC curve, classification re
 
 ## 📸 Screenshots
 
-> *Add screenshots of key outputs here before submission, for example:*
-- Dashboard home page (Predictor tab)
-- News Sentiment Tester with a sample headline result
-- Model Leaderboard comparison table
-- Confusion matrix / ROC curve from `09_model_evaluation.py`
+> [Uploading image.png…]()
 
-```markdown
-![Dashboard Home](screenshots/dashboard_home.png)
-![Sentiment Tester](screenshots/sentiment_tester.png)
-![Model Leaderboard](screenshots/model_leaderboard.png)
-![Confusion Matrix](screenshots/confusion_matrix.png)
-```
-
----
 
 ## 🚧 Limitations & Future Work
 
